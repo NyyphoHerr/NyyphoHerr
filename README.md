@@ -8,13 +8,13 @@
 <h3>QA engineer/Front-end developer</h3>
 </div>
 
-_Я skills and tools:_
+_My skills and tools:_
 -
-> МОИ СКИЛЫ КАК МЕНЯ
+> Мало что уметь сам
 
 _developer skills and tools:_ 
 -
-> HTML, CSS, Sass, JavaScript, TypeScript, React, Redux, Git, Material UI, REST, API, Axios, Figma
+> 🤔🤷‍♂️🤯🎉
 
 <!--
 **NyyphoHerr/NyyphoHerr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
